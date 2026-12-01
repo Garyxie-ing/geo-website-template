@@ -10,6 +10,8 @@
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Garyxie-ing/geo-website-template) [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/Garyxie-ing/geo-website-template)
 
+Live demo: https://garyxie-ing.github.io/geo-website-template/
+
 ## What is this
 
 A website template for brands, indie developers, and small businesses. Fork it, edit `config/site.json`, and your brand name, product, selling points, price, FAQ, and contact details will appear across the whole site.
