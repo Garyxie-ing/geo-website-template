@@ -14,6 +14,14 @@ export const metadata: Metadata = {
   description: config.brand.description,
   openGraph: {
     description: config.brand.description,
+    images: [
+      {
+        alt: `${brandName} social preview`,
+        height: 1120,
+        url: '/docs/social-preview.png',
+        width: 2240,
+      },
+    ],
     locale: 'zh_CN',
     siteName: brandName,
     title: `${brandName} | ${brandTagline}`,
